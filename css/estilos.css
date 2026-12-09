@@ -124,3 +124,9 @@ footer { background: #12153a; }
 #saludar { display: block; width: 100%; border: 0; background: none; cursor: pointer; }
 .estante { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 800px) { .estante { grid-template-columns: 1fr; } }
+
+.captura { display: block; width: 100%; height: auto; margin-bottom: 1rem; border-radius: 10px; }
+#cv { background: var(--noche); color: #fff; border-radius: 18px; }
+.logros { padding-left: 1.2rem; max-width: 75ch; }
+.redes { margin-top: 1.2rem; }
+.redes a { display: inline-block; margin-right: 1rem; }
