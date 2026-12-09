@@ -130,3 +130,22 @@ footer { background: #12153a; }
 .logros { padding-left: 1.2rem; max-width: 75ch; }
 .redes { margin-top: 1.2rem; }
 .redes a { display: inline-block; margin-right: 1rem; }
+
+/* Adaptación a cualquier pantalla */
+img { max-width: 100%; }
+.estante { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.libro, .inicio > * { min-width: 0; }
+.redes a { overflow-wrap: anywhere; }
+@media (max-width: 1000px) {
+  #menu-boton { display: block; }
+  nav { display: none; width: 100%; }
+  nav.abierto { display: grid; }
+  nav a { margin: .4rem 0; }
+}
+@media (max-width: 800px) {
+  .estante, .inicio { grid-template-columns: minmax(0, 1fr); }
+  section { margin: 1rem .6rem; }
+  h2 { font-size: 2rem; }
+}
+section * { max-width: 100%; overflow-wrap: break-word; }
+@media (max-width: 360px) { h1 { font-size: 2.3rem; } .boton { font-size: .85rem; } }
